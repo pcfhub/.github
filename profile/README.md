@@ -45,10 +45,9 @@ search controls, read their properties and documentation, and validate a
 claude mcp add --transport http pcfhub https://pcfhub.dev/mcp
 ```
 
-Setup for other clients is on [pcfhub.dev/api](https://pcfhub.dev/api). It is listed
+Setup for other clients is on [pcfhub.dev/ai](https://pcfhub.dev/ai). It is listed
 in the official MCP Registry as `io.github.pcfhub/pcfhub`, and on
-[Glama](https://glama.ai/mcp/connectors/io.github.pcfhub/pcfhub) and
-[Smithery](https://smithery.ai/servers/pcfhub/pcfhub).
+[Glama](https://glama.ai/mcp/connectors/io.github.pcfhub/pcfhub).
 
 ## What's in this organisation
 
